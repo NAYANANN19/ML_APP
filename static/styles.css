@@ -1,0 +1,53 @@
+body{
+    background-color:rgb(247, 221, 174);
+    display: flex;
+    justify-content: center;
+    color: black;
+}
+
+p {
+   color:rgb(7, 7, 6) ;
+   font-size: 24px;
+}
+img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.profile-section{
+    background-color: rgb(243, 234, 217);
+    text-align: center;
+    border-radius: 8px;
+    padding: 24px;
+    width: 50%;
+}
+button{
+    border: none;
+    background-color: rgb(10, 117, 211);
+    height: 40px;
+    width: 90%;
+    color: white;
+    border-radius: 8px;
+    margin-right: 4px;
+    border: 2px solid rgb(194, 194, 245);
+    margin-top: 5px;
+    margin-left: 4px;
+}
+button :hover{
+    background-color: rgb(175, 245, 222);
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+input{
+    width: 90%;
+    height: 28px;
+}
+form{
+    background-color: rgb(153, 241, 212);
+    padding: 18px;
+    border-radius: 16px;
+}

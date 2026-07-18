@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" 
+    content="width=device-width,
+     initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="static/styles.css">
+</head>
+<body>
+    <form action="/predict" methods="POST">
+        <h1>House price prediction</h1>
+        <label>Area:</label>
+        <input type="number" name="area"/>
+        <br />
+        <label>Age of house:</label>
+        <input type="number" name="age">
+        <br />
+        <label>No of bedrooms:</label>
+        <input type="number" name="bedrooms"/>
+        <button type="submit">submit</button>
+        <h2>Predicted price: ${{predicted_price}}</h2>
+    </form>
+</body>
+</html>
